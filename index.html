@@ -2,491 +2,414 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-    <meta name="theme-color" content="#0a0a0a">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <title>Portafolio Profesional - Bailarina</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101010">
+    <meta name="description" content="Portafolio de Dayana Hernández, bailarina y artista escénica. Danza contemporánea, Escuela Municipal de Artes, Bucaramanga.">
+    <title>Dayana Hernández — Bailarina y artista escénica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <span class="logo-text">Bailarina</span>
+    <a class="skip" href="#identidad">Saltar al contenido</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <header class="nav" id="nav">
+        <a class="nav-mark" href="#inicio">Dayana Hernández</a>
+        <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menú</button>
+        <nav class="nav-links" id="navLinks" aria-label="Secciones">
+            <a href="#obras">Obra</a>
+            <a href="#identidad">Identidad</a>
+            <a href="#investigacion">Investigación</a>
+            <a href="#trayectoria">Trayectoria</a>
+            <a href="#formacion">Formación</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-media">
+                <img src="images/foto-principal.jpg?v=2" alt="Dayana Hernández con vestido blanco, mirando por encima del hombro">
             </div>
-            <ul class="nav-menu" id="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Inicio</a>
+            <div class="hero-copy">
+                <p class="hero-role">Bailarina · Artista escénica</p>
+                <h1>Dayana<br>Hernández</h1>
+                <p class="hero-phrase">El cuerpo también tiene una voz.<br><em>Y la mía está en constante movimiento.</em></p>
+                <a class="hero-scroll" href="#obras">Desplazar</a>
+            </div>
+        </section>
+
+        <section class="identity" id="identidad">
+            <div class="section-label">
+                <span>01</span>
+                <h2>Identidad</h2>
+            </div>
+            <div class="identity-layout">
+                <figure class="identity-portrait">
+                    <img src="images/sobre-mi.jpg" alt="Dayana Hernández, retrato de medio cuerpo en blanco y negro" loading="lazy">
+                </figure>
+                <div class="identity-text">
+                    <p class="lede">Soy una bailarina íntegra con 2 años de experiencia en la danza, enfocada principalmente en la danza contemporánea.</p>
+                    <p>Mi formación se ha desarrollado en la Escuela Municipal de Artes, y los primeros pasos se dieron en Studio 5, donde aprendí a conectar la técnica con la expresión emocional. La danza para mí es más que un arte: es una forma de vida que me enseña disciplina, sensibilidad y perseverancia en cada movimiento.</p>
+                    <dl class="facts">
+                        <div>
+                            <dt>Práctica</dt>
+                            <dd>Danza contemporánea</dd>
+                        </div>
+                        <div>
+                            <dt>Formación</dt>
+                            <dd>Escuela Municipal de Artes</dd>
+                        </div>
+                        <div>
+                            <dt>Base</dt>
+                            <dd>Bucaramanga</dd>
+                        </div>
+                        <div>
+                            <dt>Escena</dt>
+                            <dd>2 años · 15 presentaciones</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section class="works" id="obras">
+            <div class="section-label">
+                <span>02</span>
+                <h2>Obra</h2>
+            </div>
+            <p class="works-intro">Archivo de lo que está registrado: una obra en video, un conjunto de fotografías de escena y la compañía que aparece en las tomas.</p>
+
+            <article class="work work-feature">
+                <button type="button" class="work-open" data-open="detail-matadero">
+                    <img src="videos/el-matadero.jpg" alt="Fotograma de El Matadero" loading="lazy">
+                    <span class="work-meta">
+                        <span class="work-index">01</span>
+                        <span class="work-name">El Matadero</span>
+                        <span class="work-note">Laboratorio de creación · EMA</span>
+                    </span>
+                </button>
+            </article>
+
+            <div class="work-row">
+                <article class="work">
+                    <button type="button" class="work-open" data-open="detail-escena">
+                        <img src="images/presentacion9.jpeg" alt="Figura central en luz ámbar" loading="lazy">
+                        <span class="work-meta">
+                            <span class="work-index">02</span>
+                            <span class="work-name">Registro de escena</span>
+                            <span class="work-note">Seis fotografías</span>
+                        </span>
+                    </button>
+                </article>
+                <article class="work">
+                    <button type="button" class="work-open" data-open="detail-compania">
+                        <img src="images/presentacion2.jpeg" alt="Intérpretes con un canasto, Siete Setenta y Siete" loading="lazy">
+                        <span class="work-meta">
+                            <span class="work-index">03</span>
+                            <span class="work-name">Siete Setenta &amp; Siete</span>
+                            <span class="work-note">Dance Company</span>
+                        </span>
+                    </button>
+                </article>
+            </div>
+
+            <ol class="reel">
+                <li>
+                    <button type="button" data-open="detail-himno">
+                        <span>04</span>
+                        <strong>Himno</strong>
+                        <em>Video</em>
+                    </button>
                 </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">Sobre mí</a>
+                <li>
+                    <button type="button" data-open="detail-muestra">
+                        <span>05</span>
+                        <strong>Muestra final</strong>
+                        <em>EMA · Video</em>
+                    </button>
                 </li>
-                <li class="nav-item">
-                    <a href="#gallery" class="nav-link">Galería</a>
+                <li>
+                    <button type="button" data-open="detail-expresion">
+                        <span>06</span>
+                        <strong>Expresión moderna</strong>
+                        <em>Video</em>
+                    </button>
                 </li>
-                <li class="nav-item">
-                    <a href="#videos" class="nav-link">Videos</a>
+            </ol>
+        </section>
+
+        <section class="research" id="investigacion">
+            <div class="section-label">
+                <span>03</span>
+                <h2>Investigación</h2>
+            </div>
+            <blockquote>
+                <p>La danza para mí es más que un arte: es una forma de vida.</p>
+            </blockquote>
+            <div class="research-grid">
+                <article>
+                    <h3>Cuerpo y emoción</h3>
+                    <p>En la Escuela Municipal de Artes el trabajo fue conectar la técnica con la expresión emocional, y entender que cada movimiento tiene un propósito y una historia detrás.</p>
+                </article>
+                <article>
+                    <h3>Escena</h3>
+                    <p>Ferias, eventos culturales y presentaciones. El escenario aparece en el archivo como el lugar donde la danza permite ser, sentir y transformar.</p>
+                </article>
+                <article>
+                    <h3>Tecnología y artes</h3>
+                    <p>En el colegio, la robótica abrió un interés por la tecnología. En 2026, el diplomado Tecnologías y Artes de Ágora vuelve a cruzar la danza con ese campo.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="path" id="trayectoria">
+            <div class="section-label">
+                <span>04</span>
+                <h2>Trayectoria</h2>
+            </div>
+            <ol class="path-list">
+                <li>
+                    <h3>El descubrimiento</h3>
+                    <p>Desde pequeña, la danza llamó su atención: ver cómo el cuerpo podía expresar tanto sin decir una palabra. La formación formal llegó más tarde. El ballet quedó como un sueño guardado en silencio.</p>
                 </li>
-                <li class="nav-item">
-                    <a href="#experience" class="nav-link">Experiencia</a>
+                <li>
+                    <h3>Entre la técnica y la pasión</h3>
+                    <p>En el colegio formó parte del equipo de robótica. La danza seguía ahí. Mientras programaba o estudiaba, pensaba en moverse libremente sobre un escenario.</p>
                 </li>
-                <li class="nav-item">
-                    <a href="#certificates" class="nav-link">Certificados</a>
+                <li>
+                    <h3>Escuela Municipal de Artes</h3>
+                    <p>Inició el Técnico Laboral en Danza. Aprendió a conectar el cuerpo con las emociones, a valorar la disciplina y a entender que cada movimiento tiene un propósito.</p>
                 </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contacto</a>
+                <li>
+                    <h3>Participaciones artísticas</h3>
+                    <p>Ferias y eventos culturales. Cada presentación ha sido un recordatorio de por qué ama la danza: porque le permite ser, sentir y transformar.</p>
+                </li>
+                <li>
+                    <h3>Mi danza, mi reflejo</h3>
+                    <p>Hoy la danza es una forma de vida. En cada ensayo, paso y presentación deja una parte de sí. Bailar le ha enseñado perseverancia, sensibilidad y amor por el proceso.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="study" id="formacion">
+            <div class="section-label">
+                <span>05</span>
+                <h2>Formación</h2>
+            </div>
+            <ul class="study-list">
+                <li>
+                    <span class="study-year">—</span>
+                    <div>
+                        <h3>Técnico Laboral en Danza</h3>
+                        <p>Escuela Municipal de Artes</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="study-year">—</span>
+                    <div>
+                        <h3>Primeros pasos</h3>
+                        <p>Studio 5</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="study-year">2026</span>
+                    <div>
+                        <h3>Diplomado en danza y tecnología</h3>
+                        <p>Tecnologías y Artes · Ágora</p>
+                        <button type="button" class="text-btn" data-cert="certificados/DiplomadoAgora2026.pdf" data-title="Diplomado en danza y tecnología" data-sub="Tecnologías y Artes · Ágora" data-year="2026">Ver documento</button>
+                    </div>
+                </li>
+                <li>
+                    <span class="study-year">2025</span>
+                    <div>
+                        <h3>Participación en simposio</h3>
+                        <p>Evento académico</p>
+                        <button type="button" class="text-btn" data-cert="certificados/ParticipacionSimposio.jpg" data-title="Participación en Simposio" data-sub="Evento académico" data-year="2025">Ver documento</button>
+                    </div>
+                </li>
+                <li>
+                    <span class="study-year">2025</span>
+                    <div>
+                        <h3>Certificado Himno</h3>
+                        <p>Reconocimiento</p>
+                        <button type="button" class="text-btn" data-cert="certificados/CertificadoDayanaHimno.pdf" data-title="Certificado Himno" data-sub="Reconocimiento" data-year="2025">Ver documento</button>
+                    </div>
                 </li>
             </ul>
-            <div class="hamburger" id="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+        </section>
+
+        <section class="contact" id="contacto">
+            <p class="contact-phrase">Las historias también se cuentan a través del movimiento.</p>
+            <p class="contact-lead">Colaboraciones, proyectos escénicos e invitaciones profesionales.</p>
+            <ul class="contact-list">
+                <li><a href="mailto:dayana82006@gmail.com">dayana82006@gmail.com</a></li>
+                <li><a href="tel:+573125006423">+57 312 500 6423</a></li>
+                <li>Bucaramanga, Colombia</li>
+                <li><a href="https://www.instagram.com/dayana_08h?igsh=MWk5NG5vc29ra3Fsdg==" rel="noopener noreferrer">Instagram</a></li>
+                <li><a href="https://www.facebook.com/share/1DT2afy7ZX/" rel="noopener noreferrer">Facebook</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Dayana Hernández</p>
+        <p>Bucaramanga</p>
+    </footer>
+
+    <dialog class="detail" hidden id="detail-matadero" aria-labelledby="title-matadero">
+        <div class="detail-bar">
+            <p>01 · Obra</p>
+            <button type="button" class="detail-close" data-close>Cerrar</button>
         </div>
-    </nav>
+        <h2 id="title-matadero">El Matadero</h2>
+        <p class="detail-role">Intérprete · Laboratorio de creación, Escuela Municipal de Artes</p>
+        <p>Fragmento en video de la obra El Matadero, producto de un laboratorio de creación de la EMA.</p>
+        <video controls preload="metadata" playsinline poster="videos/el-matadero.jpg">
+            <source src="videos/el-matadero.mp4" type="video/mp4">
+        </video>
+    </dialog>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">
-                        <span class="title-line">Dayana </span>
-                        <span class="title-line">Hernandez</span>
-                    </h1>
-                    <p class="hero-subtitle">Bailarina profesional especializada en ballet clásico y danza contemporánea</p>
-                    <div class="hero-buttons">
-                        <a href="#gallery" class="btn btn-primary">Ver Trabajo</a>
-                        <a href="#contact" class="btn btn-secondary">Contactar</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="hero-photo">
-                        <img src="images/foto-principal.jpg?v=2" alt="Dayana Hernández con vestido blanco" class="hero-img">
-                    </div>
-                </div>
-            </div>
+    <dialog class="detail" hidden id="detail-escena" aria-labelledby="title-escena">
+        <div class="detail-bar">
+            <p>02 · Registro fotográfico</p>
+            <button type="button" class="detail-close" data-close>Cerrar</button>
         </div>
-        <div class="scroll-indicator">
-            <div class="scroll-arrow"></div>
+        <h2 id="title-escena">Registro de escena</h2>
+        <p class="detail-role">Fotografías de escena contemporánea</p>
+        <p>El nombre de la obra no está consignado en este archivo. Cada foto conserva el título con el que fue registrada.</p>
+        <div class="detail-photos" data-work="escena">
+            <figure class="frame">
+                <img src="images/presentacion9.jpeg" alt="Bailarina de pie con vestido claro, iluminada en ámbar, sobre intérpretes recostados" style="object-position: center 42%" loading="lazy">
+                <figcaption><strong>Figura central</strong><span class="gallery-story">Figura de pie en luz ámbar, sobre intérpretes recostados. El contraste queda entre quien permanece en pie y los cuerpos en el suelo.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion12.jpeg" alt="Grupo de bailarines entrelazados con telas blancas sobre un escenario oscuro" style="object-position: center 72%" loading="lazy">
+                <figcaption><strong>Composición</strong><span class="gallery-story">Grupo entrelazado con telas blancas, aislado en un escenario casi negro.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion11.jpeg" alt="Cuerpos cubiertos por una tela blanca bajo luz azul" style="object-position: center 62%" loading="lazy">
+                <figcaption><strong>Bajo la tela</strong><span class="gallery-story">Cuerpos cubiertos por una tela blanca, en luz azul. La escena reduce al grupo a una sola forma.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion8.jpeg" alt="Intérprete con máscara de animal en un escenario magenta" style="object-position: 22% center" loading="lazy">
+                <figcaption><strong>La máscara</strong><span class="gallery-story">Una intérprete con máscara de animal, en magenta, frente al grupo.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion10.jpeg" alt="Intérprete con una tela translúcida bajo luz ámbar" style="object-position: 38% 30%" loading="lazy">
+                <figcaption><strong>El velo</strong><span class="gallery-story">Primer plano con una tela translúcida en luz ámbar, y otro intérprete al fondo.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion13.jpeg" alt="Elenco de seis intérpretes al final de la función" style="object-position: center 42%" loading="lazy">
+                <figcaption><strong>Elenco</strong><span class="gallery-story">Saludo final. El elenco en línea, al cierre de la función.</span></figcaption>
+            </figure>
         </div>
-    </section>
+    </dialog>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Sobre mí</h2>
-                <p class="section-subtitle">Mi pasión por la danza comenzó hace más de 15 años</p>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="about-description">
-                        Soy una bailarina integra con 2 años de experiencia en la danza, enfocada principalmente en los estilos 
-                        de danza contemporánea. Mi formación se ha desarrollado en la Escuela Municipal de Artes, y los primeros pasos que se dieron en Studio 5,
-                        donde he aprendido a conectar la técnica con la expresión emocional. La danza para mí es más que un arte: 
-                        es una forma de vida que me enseña disciplina, sensibilidad y perseverancia en cada movimiento.
-                    </p>
-                    <div class="about-stats">
-                        <div class="stat">
-                            <span class="stat-number">2+</span>
-                            <span class="stat-label">Años de experiencia</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">15+</span>
-                            <span class="stat-label">Presentaciones</span>
-                        </div>
-                        
-                    </div>
-                </div>
-                <div class="about-image">
-                    <div class="about-photo">
-                        <img src="images/sobre-mi.jpg" alt="Dayana Hernández, retrato de medio cuerpo en blanco y negro" class="about-img">
-                    </div>
-                </div>
-            </div>
+    <dialog class="detail" hidden id="detail-compania" aria-labelledby="title-compania">
+        <div class="detail-bar">
+            <p>03 · Compañía</p>
+            <button type="button" class="detail-close" data-close>Cerrar</button>
         </div>
-    </section>
-
-    <!-- Gallery Section -->
-    <section id="gallery" class="gallery">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Galería</h2>
-                <p class="section-subtitle">Momentos capturados de mi arte en movimiento</p>
-                <p class="gallery-hint">Seis piezas para empezar. Al abrir una foto aparecen el contexto y los créditos</p>
-            </div>
-            <div class="gallery-filters" role="group" aria-label="Filtrar galería">
-                <button type="button" class="filter-btn active" data-filter="all">Todas</button>
-                <button type="button" class="filter-btn" data-filter="escena">Escena</button>
-                <button type="button" class="filter-btn" data-filter="compania">Compañía</button>
-            </div>
-            <div class="gallery-grid is-collapsed">
-                <div class="gallery-item feature" data-category="escena" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion9.jpeg" alt="Bailarina de pie con vestido claro, iluminada en ámbar, sobre intérpretes recostados en el suelo" class="gallery-img" style="object-position: center 42%;" loading="lazy">
-                        <div class="gallery-overlay"><h3>Figura central</h3></div>
-                    </div>
-                    <p class="gallery-story">Figura de pie en luz ámbar, sobre intérpretes recostados. El contraste queda entre quien permanece en pie y los cuerpos en el suelo.</p>
-                </div>
-                <div class="gallery-item tile" data-category="escena" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion12.jpeg" alt="Grupo de bailarines entrelazados con telas blancas sobre un escenario oscuro" class="gallery-img" style="object-position: center 78%;" loading="lazy">
-                        <div class="gallery-overlay"><h3>Composición</h3></div>
-                    </div>
-                    <p class="gallery-story">Grupo entrelazado con telas blancas, aislado en un escenario casi negro. La toma deja aire alrededor de los cuerpos.</p>
-                </div>
-                <div class="gallery-item tile" data-category="escena" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion11.jpeg" alt="Cuerpos cubiertos por una tela blanca bajo luz azul en el escenario" class="gallery-img" style="object-position: center 62%;" loading="lazy">
-                        <div class="gallery-overlay"><h3>Bajo la tela</h3></div>
-                    </div>
-                    <p class="gallery-story">Cuerpos cubiertos por una tela blanca, en luz azul. La escena reduce al grupo a una sola forma sobre el piso oscuro.</p>
-                </div>
-                <div class="gallery-item feature" data-category="escena" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion8.jpeg" alt="Bailarina con máscara de animal en un escenario iluminado de magenta, frente a un grupo de intérpretes" class="gallery-img" style="object-position: 22% center;" loading="lazy">
-                        <div class="gallery-overlay"><h3>La máscara</h3></div>
-                    </div>
-                    <p class="gallery-story">Una intérprete con máscara de animal, en magenta, frente al grupo. Danza contemporánea de fuerte contraste entre la figura sola y el conjunto.</p>
-                </div>
-                <div class="gallery-item tile" data-category="escena" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion10.jpeg" alt="Bailarina sosteniendo una tela translúcida, con otro intérprete al fondo, bajo luz ámbar" class="gallery-img" style="object-position: 38% 30%;" loading="lazy">
-                        <div class="gallery-overlay"><h3>El velo</h3></div>
-                    </div>
-                    <p class="gallery-story">Primer plano con una tela translúcida en luz ámbar, y otro intérprete al fondo. La tela ocupa el primer término de la escena.</p>
-                </div>
-                <div class="gallery-item tile" data-category="compania" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion7.jpeg" alt="Tres intérpretes en luz azul, vistos desde la platea" class="gallery-img" style="object-position: center 34%;" loading="lazy">
-                        <div class="gallery-overlay"><h3>En azul</h3></div>
-                    </div>
-                    <p class="gallery-story">Tres intérpretes en luz azul, vistos desde la platea. Una toma más contenida, de Siete Setenta &amp; Siete Dance Company.</p>
-                </div>
-                <div class="gallery-item tall gallery-extra" data-category="compania" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion2.jpeg" alt="Tres intérpretes alrededor de un canasto, con luz verde y ámbar" class="gallery-img" loading="lazy">
-                        <div class="gallery-overlay"><h3>La cesta</h3></div>
-                    </div>
-                    <p class="gallery-story">Tres intérpretes alrededor de un canasto, con luz verde y ámbar. Siete Setenta &amp; Siete Dance Company.</p>
-                </div>
-                <div class="gallery-item tall gallery-extra" data-category="compania" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion6.jpeg" alt="Dúo de intérpretes en luz cálida frente al muro de Siete Setenta y Siete" class="gallery-img" style="object-position: center 42%;" loading="lazy">
-                        <div class="gallery-overlay"><h3>Dúo</h3></div>
-                    </div>
-                    <p class="gallery-story">Dúo en luz cálida, frente al muro de la compañía. Siete Setenta &amp; Siete Dance Company.</p>
-                </div>
-                <div class="gallery-item tall gallery-extra" data-category="compania" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion3.jpeg" alt="El mismo trío de intérpretes, con ramaje dentro del canasto" class="gallery-img" loading="lazy">
-                        <div class="gallery-overlay"><h3>El ramaje</h3></div>
-                    </div>
-                    <p class="gallery-story">El mismo trío, ahora con el ramaje dentro del canasto. La luz se concentra en el centro del grupo. Siete Setenta &amp; Siete Dance Company.</p>
-                </div>
-                <div class="gallery-item tile gallery-extra" data-category="compania" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion1.jpeg" alt="Retrato de grupo con canastos de Siete Setenta y Siete Dance Company" class="gallery-img" loading="lazy">
-                        <div class="gallery-overlay"><h3>Siete Setenta</h3></div>
-                    </div>
-                    <p class="gallery-story">Retrato de grupo con canastos, en el espacio de la compañía. Siete Setenta &amp; Siete Dance Company.</p>
-                </div>
-                <div class="gallery-item tile gallery-extra" data-category="compania" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion4.jpeg" alt="Otra toma de conjunto de Siete Setenta y Siete Dance Company" class="gallery-img" loading="lazy">
-                        <div class="gallery-overlay"><h3>La compañía</h3></div>
-                    </div>
-                    <p class="gallery-story">Otra toma de conjunto, con el elenco en el suelo y de pie. Siete Setenta &amp; Siete Dance Company.</p>
-                </div>
-                <div class="gallery-item tile gallery-extra" data-category="escena" tabindex="0">
-                    <div class="gallery-image">
-                        <img src="images/presentacion13.jpeg" alt="Elenco de seis intérpretes en reverencia al final de la función" class="gallery-img" style="object-position: center 42%;" loading="lazy">
-                        <div class="gallery-overlay"><h3>Elenco</h3></div>
-                    </div>
-                    <p class="gallery-story">Saludo final. El elenco en línea, al cierre de la función.</p>
-                </div>
-            </div>
-            <button type="button" class="gallery-more" id="galleryMore" aria-expanded="false">Ver las 12 piezas</button>
+        <h2 id="title-compania">Siete Setenta &amp; Siete</h2>
+        <p class="detail-role">Participación escénica · Siete Setenta &amp; Siete Dance Company</p>
+        <p>El nombre de la compañía está en las fotografías. No hay en el archivo un título de obra distinto de ese crédito.</p>
+        <div class="detail-photos" data-work="compania">
+            <figure class="frame">
+                <img src="images/presentacion2.jpeg" alt="Tres intérpretes alrededor de un canasto, con luz verde y ámbar" loading="lazy">
+                <figcaption><strong>La cesta</strong><span class="gallery-story">Tres intérpretes alrededor de un canasto, con luz verde y ámbar. Siete Setenta &amp; Siete Dance Company.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion6.jpeg" alt="Dúo frente al muro de Siete Setenta y Siete" style="object-position: center 40%" loading="lazy">
+                <figcaption><strong>Dúo</strong><span class="gallery-story">Dúo en luz cálida, frente al muro de la compañía. Siete Setenta &amp; Siete Dance Company.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion3.jpeg" alt="El mismo trío, con ramaje dentro del canasto" loading="lazy">
+                <figcaption><strong>El ramaje</strong><span class="gallery-story">El mismo trío, ahora con el ramaje dentro del canasto. Siete Setenta &amp; Siete Dance Company.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion7.jpeg" alt="Tres intérpretes en luz azul, vistos desde la platea" style="object-position: center 34%" loading="lazy">
+                <figcaption><strong>En azul</strong><span class="gallery-story">Tres intérpretes en luz azul, vistos desde la platea.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion1.jpeg" alt="Retrato de grupo con canastos de Siete Setenta y Siete" loading="lazy">
+                <figcaption><strong>Siete Setenta</strong><span class="gallery-story">Retrato de grupo con canastos, en el espacio de la compañía.</span></figcaption>
+            </figure>
+            <figure class="frame">
+                <img src="images/presentacion4.jpeg" alt="Otra toma de conjunto de Siete Setenta y Siete" loading="lazy">
+                <figcaption><strong>La compañía</strong><span class="gallery-story">Otra toma de conjunto, con el elenco en el suelo y de pie.</span></figcaption>
+            </figure>
         </div>
-    </section>
+    </dialog>
 
-    <!-- Videos Section -->
-    <section id="videos" class="videos">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Videos</h2>
-                <p class="section-subtitle">Presentaciones en movimiento - Mi arte en acción</p>
-            </div>
-            <div class="videos-grid">
-                <div class="video-item">
-                    <div class="video-container">
-                        <video class="video-player" controls preload="metadata" poster="videos/el-matadero.jpg">
-                            <source src="videos/el-matadero.mp4" type="video/mp4">
-                            Tu navegador no soporta el elemento video.
-                        </video>
-                    </div>
-                    <div class="video-info">
-                        <h3>El Matadero</h3>
-                        <p>Laboratorio de creación · EMA</p>
-                    </div>
-                </div>
-                <div class="video-item">
-                    <div class="video-container">
-                        <video class="video-player" controls>
-                            <source src="videos/presentacion2.mp4" type="video/mp4">
-                            Tu navegador no soporta el elemento video.
-                        </video>
-                    </div>
-                    <div class="video-info">
-                        <h3>Danza Contemporánea</h3>
-                        <p>Expresión Moderna</p>
-                    </div>
-                </div>
-                <div class="video-item">
-                    <div class="video-container">
-                        <video class="video-player" controls>
-                            <source src="videos/presentacion3.mp4" type="video/mp4">
-                            Tu navegador no soporta el elemento video.
-                        </video>
-                    </div>
-                    <div class="video-info">
-                        <h3>Danza Contemporánea</h3>
-                        <p>Muestra final EMA</p>
-                    </div>
-                </div>
-                <div class="video-item">
-                    <div class="video-container">
-                        <video class="video-player" controls>
-                            <source src="videos/presentacion4.mp4" type="video/mp4">
-                            Tu navegador no soporta el elemento video.
-                        </video>
-                    </div>
-                    <div class="video-info">
-                        <h3>Danza Contemporánea</h3>
-                        <p>HIMNO</p>
-                    </div>
-                </div>
-            </div>
+    <dialog class="detail" hidden id="detail-himno" aria-labelledby="title-himno">
+        <div class="detail-bar">
+            <p>04 · Video</p>
+            <button type="button" class="detail-close" data-close>Cerrar</button>
         </div>
-    </section>
+        <h2 id="title-himno">Himno</h2>
+        <p class="detail-role">Video registrado en el portafolio</p>
+        <p>La pieza está también en formación, con el certificado de 2025.</p>
+        <video controls preload="metadata" playsinline>
+            <source src="videos/presentacion4.mp4" type="video/mp4">
+        </video>
+    </dialog>
 
-    <!-- Experience Section -->
-<section id="experience" class="experience">
-    <div class="container">
-        <div class="section-header">
-            <h2 class="section-title">Experiencia</h2>
-            <p class="section-subtitle">Mi trayectoria profesional en la danza</p>
+    <dialog class="detail" hidden id="detail-muestra" aria-labelledby="title-muestra">
+        <div class="detail-bar">
+            <p>05 · Video</p>
+            <button type="button" class="detail-close" data-close>Cerrar</button>
         </div>
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-date"></div>
-                <div class="timeline-content">
-                    <h3>El descubrimiento</h3>
-                    <p>
-                        Desde pequeña, la danza siempre me llamó la atención. Me fascinaba ver cómo el cuerpo podía expresar tanto sin decir una sola palabra. 
-                        Aunque en ese momento no tuve la oportunidad de formarme formalmente, sentía una conexión muy profunda con el arte, especialmente con el ballet. 
-                        Era un sueño que guardaba en silencio, pero que nunca dejé de imaginar.
-                    </p>
-                </div>
-            </div>
+        <h2 id="title-muestra">Muestra final</h2>
+        <p class="detail-role">Escuela Municipal de Artes</p>
+        <p>Video de la muestra final de la EMA.</p>
+        <video controls preload="metadata" playsinline>
+            <source src="videos/presentacion3.mp4" type="video/mp4">
+        </video>
+    </dialog>
 
-            <div class="timeline-item">
-                <div class="timeline-date"></div>
-                <div class="timeline-content">
-                    <h3>Entre la técnica y la pasión</h3>
-                    <p>
-                        Durante el colegio, formé parte del equipo de robótica, lo que despertó mi amor por la tecnología y la programación. 
-                        Sin embargo, la danza seguía ahí, latente, acompañándome en cada etapa. 
-                        A veces, mientras programaba o estudiaba, pensaba en lo mucho que me gustaría poder moverme libremente sobre un escenario.
-                    </p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-date"></div>
-                <div class="timeline-content">
-                    <h3>Escuela Municipal de Artes</h3>
-                    <p>
-                        Después de años soñándolo, por fin decidí dar el paso e iniciar mi formación en la Escuela Municipal de Artes, 
-                        en el Técnico Laboral en Danza. Este momento marcó un antes y un después en mi vida. 
-                        Aprendí a conectar mi cuerpo con mis emociones, a valorar la disciplina y a entender que cada movimiento tiene un propósito y una historia detrás.
-                    </p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-date"></div>
-                <div class="timeline-content">
-                    <h3>Participaciones artísticas</h3>
-                    <p>
-                        He tenido la oportunidad de participar en ferias y eventos culturales, experiencias que me han permitido compartir el arte con otras personas 
-                        y sentir la magia de estar sobre el escenario. Cada presentación ha sido un recordatorio de por qué amo tanto la danza: 
-                        porque me permite ser, sentir y transformar.
-                    </p>
-                </div>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-date"></div>
-                <div class="timeline-content">
-                    <h3>Mi danza, mi reflejo</h3>
-                    <p>
-                        Hoy la danza es mucho más que una técnica para mí. Es una forma de vida. 
-                        En cada ensayo, en cada paso y en cada presentación, dejo una parte de mí. 
-                        Bailar me ha enseñado perseverancia, sensibilidad y amor por el proceso. 
-                        Es mi manera de expresarme, de sanar y de seguir creciendo.
-                    </p>
-                </div>
-            </div>
+    <dialog class="detail" hidden id="detail-expresion" aria-labelledby="title-expresion">
+        <div class="detail-bar">
+            <p>06 · Video</p>
+            <button type="button" class="detail-close" data-close>Cerrar</button>
         </div>
-    </div>
-</section>
+        <h2 id="title-expresion">Expresión moderna</h2>
+        <p class="detail-role">Video registrado en el portafolio</p>
+        <video controls preload="metadata" playsinline>
+            <source src="videos/presentacion2.mp4" type="video/mp4">
+        </video>
+    </dialog>
 
-
-    <!-- Certificates Section -->
-    <section id="certificates" class="certificates">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Certificados</h2>
-                <p class="section-subtitle">Reconocimientos y certificaciones profesionales</p>
-            </div>
-            <div class="certificates-grid">
-                <div class="certificate-item" onclick="openCertificateModal('certificados/DiplomadoAgora2026.pdf', 'Diplomado en danza y tecnología', 'Tecnologías y Artes · Ágora', '2026')">
-                    <div class="certificate-image">
-                        <img src="certificados/DiplomadoAgora2026.jpg" alt="Diplomado Tecnologías y Artes de Ágora, Dayana Hernández Morales, 2026" class="certificate-img">
-                        <div class="certificate-overlay">
-                            <h3>Diplomado en danza y tecnología</h3>
-                            <p>Tecnologías y Artes · Ágora</p>
-                            <span class="certificate-year">2026</span>
-                            <i class="fas fa-expand-arrows-alt"></i>
-                        </div>
-                    </div>
-                </div>
-                <div class="certificate-item" onclick="openCertificateModal('certificados/ParticipacionSimposio.jpg', 'Participación en Simposio', 'Evento Académico', '2025')">
-                    <div class="certificate-image">
-                        <img src="certificados/ParticipacionSimposio.jpg" alt="Participación en Simposio" class="certificate-img">
-                        <div class="certificate-overlay">
-                            <h3>Participación en Simposio</h3>
-                            <p>Evento Académico</p>
-                            <span class="certificate-year">2025</span>
-                            <i class="fas fa-expand-arrows-alt"></i>
-                        </div>
-                    </div>
-                </div>
-                <div class="certificate-item" onclick="openCertificateModal('certificados/CertificadoDayanaHimno.pdf', 'Certificado Dayana Himno', 'Reconocimiento Profesional', '2025')">
-                    <div class="certificate-image">
-                        <div class="certificate-pdf">
-                            <i class="fas fa-file-pdf"></i>
-                            <p>Certificado Dayana Himno</p>
-                            <div class="pdf-link">
-                                <i class="fas fa-expand-arrows-alt"></i> Ver Certificado
-                            </div>
-                        </div>
-                        <div class="certificate-overlay">
-                            <h3>Certificado Dayana Himno</h3>
-                            <p>Reconocimiento Profesional</p>
-                            <span class="certificate-year">2025</span>
-                            <i class="fas fa-expand-arrows-alt"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Contacto</h2>
-                <p class="section-subtitle">¿Interesado en colaborar? ¡Hablemos!</p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h3>Email</h3>
-                            <p>dayana82006@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h3>Teléfono</h3>
-                            <p>+57 3125006423</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h3>Ubicación</h3>
-                            <p>Bucaramanga, Colombia</p>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://www.instagram.com/dayana_08h?igsh=MWk5NG5vc29ra3Fsdg==" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.facebook.com/share/1DT2afy7ZX/" class="social-link"><i class="fab fa-facebook"></i></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Gallery lightbox -->
-    <div id="galleryLightbox" class="gallery-lightbox" hidden>
-        <button type="button" class="gallery-lightbox-close" id="galleryLightboxClose" aria-label="Cerrar foto">&times;</button>
-        <button type="button" class="gallery-lightbox-nav gallery-lightbox-prev" id="galleryLightboxPrev" aria-label="Foto anterior">
-            <i class="fas fa-chevron-left"></i>
-        </button>
-        <figure class="gallery-lightbox-figure">
+    <div id="galleryLightbox" class="lightbox" hidden>
+        <button type="button" class="lightbox-close" id="galleryLightboxClose" aria-label="Cerrar foto">Cerrar</button>
+        <button type="button" class="lightbox-nav lightbox-prev" id="galleryLightboxPrev" aria-label="Foto anterior">Anterior</button>
+        <figure>
             <img id="galleryLightboxImg" alt="">
-            <figcaption id="galleryLightboxCaption">
+            <figcaption>
                 <strong id="galleryLightboxTitle"></strong>
-                <span class="gallery-lightbox-story" id="galleryLightboxStory"></span>
+                <span id="galleryLightboxStory"></span>
             </figcaption>
         </figure>
-        <button type="button" class="gallery-lightbox-nav gallery-lightbox-next" id="galleryLightboxNext" aria-label="Foto siguiente">
-            <i class="fas fa-chevron-right"></i>
-        </button>
+        <button type="button" class="lightbox-nav lightbox-next" id="galleryLightboxNext" aria-label="Foto siguiente">Siguiente</button>
     </div>
 
-    <!-- Certificate Modal -->
-    <div id="certificateModal" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeCertificateModal()">&times;</span>
-            <div class="modal-header">
+    <div id="certificateModal" class="cert-modal" hidden>
+        <div class="cert-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <header>
+                <p id="modalYear"></p>
                 <h3 id="modalTitle"></h3>
                 <p id="modalSubtitle"></p>
-                <span id="modalYear" class="modal-year"></span>
-            </div>
-            <div class="modal-body">
-                <img id="modalImage" src="" alt="" class="modal-img">
-                <iframe id="modalPdf" src="" class="modal-pdf" style="display: none;"></iframe>
-            </div>
-            <div class="modal-footer">
-                <button onclick="downloadCertificate()" class="btn btn-primary">
-                    <i class="fas fa-download"></i> Descargar
-                </button>
-                <button onclick="closeCertificateModal()" class="btn btn-secondary">Cerrar</button>
-            </div>
+            </header>
+            <img id="modalImage" alt="" class="cert-img">
+            <iframe id="modalPdf" class="cert-pdf" title="Documento" hidden></iframe>
+            <footer>
+                <button type="button" id="certDownload">Descargar</button>
+                <button type="button" id="certClose">Cerrar</button>
+            </footer>
         </div>
     </div>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2024 Portafolio Profesional. Todos los derechos reservados.</p>
-                <p>Diseñado con <i class="fas fa-heart"></i> para la danza</p>
-            </div>
-        </div>
-    </footer>
 
     <script src="script.js"></script>
 </body>
