@@ -26,7 +26,8 @@ document.addEventListener('DOMContentLoaded', function () {
             const target = document.querySelector(id);
             if (!target) return;
             event.preventDefault();
-            const top = target.getBoundingClientRect().top + window.scrollY - 68;
+            const bar = document.querySelector('.nav');
+            const top = target.getBoundingClientRect().top + window.scrollY - (bar ? bar.offsetHeight : 68);
             window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
         });
     });
@@ -37,8 +38,10 @@ document.addEventListener('DOMContentLoaded', function () {
         progress.style.width = (ratio * 100) + '%';
         if (reduceMotion) return;
         const heroImg = document.querySelector('.hero-media img');
-        if (heroImg && window.scrollY < window.innerHeight) {
+        if (heroImg && window.innerWidth >= 900 && window.scrollY < window.innerHeight) {
             heroImg.style.transform = 'translateY(' + (window.scrollY * 0.08) + 'px) scale(1.04)';
+        } else if (heroImg) {
+            heroImg.style.transform = '';
         }
     }
 

@@ -384,7 +384,6 @@
 
     <div id="galleryLightbox" class="lightbox" hidden>
         <button type="button" class="lightbox-close" id="galleryLightboxClose" aria-label="Cerrar foto">Cerrar</button>
-        <button type="button" class="lightbox-nav lightbox-prev" id="galleryLightboxPrev" aria-label="Foto anterior">Anterior</button>
         <figure>
             <img id="galleryLightboxImg" alt="">
             <figcaption>
@@ -392,7 +391,10 @@
                 <span id="galleryLightboxStory"></span>
             </figcaption>
         </figure>
-        <button type="button" class="lightbox-nav lightbox-next" id="galleryLightboxNext" aria-label="Foto siguiente">Siguiente</button>
+        <div class="lightbox-controls">
+            <button type="button" class="lightbox-nav lightbox-prev" id="galleryLightboxPrev" aria-label="Foto anterior">Anterior</button>
+            <button type="button" class="lightbox-nav lightbox-next" id="galleryLightboxNext" aria-label="Foto siguiente">Siguiente</button>
+        </div>
     </div>
 
     <div id="certificateModal" class="cert-modal" hidden>
