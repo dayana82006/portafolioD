@@ -426,6 +426,8 @@ a { text-decoration: none; }
     align-items: start;
 }
 
+.study-list li.study-open { grid-template-columns: 1fr; }
+
 .text-btn {
     margin-top: 0.6rem;
     color: var(--ivory);
@@ -445,7 +447,14 @@ a { text-decoration: none; }
 
 .contact-phrase { max-width: 12em; }
 
-.contact-lead { margin: 1.25rem 0 2rem; max-width: 22rem; }
+.contact-lead { margin: 1.25rem 0 0.35rem; max-width: 24rem; }
+
+.contact-en {
+    margin: 0 0 2rem;
+    max-width: 28rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
 
 .contact-list { list-style: none; margin: 0; padding: 0; }
 
