@@ -422,11 +422,11 @@ a { text-decoration: none; }
 }
 
 .study-list li {
-    grid-template-columns: 3.2rem 1fr;
+    grid-template-columns: 5.6rem 1fr;
     align-items: start;
 }
 
-.study-list li.study-open { grid-template-columns: 1fr; }
+.study-year { white-space: nowrap; }
 
 .text-btn {
     margin-top: 0.6rem;
