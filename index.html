@@ -9,39 +9,68 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Portafolio Profesional - Bailarina</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
-        <div class="nav-pill">
-            <button type="button" class="nav-pill-menu" id="hamburger" aria-expanded="false" aria-controls="nav-menu">Menú</button>
-            <span class="nav-pill-dot" aria-hidden="true"></span>
-            <a href="#contact" class="nav-link nav-pill-contact">Contacto <span class="nav-pill-ring" aria-hidden="true"></span></a>
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Bailarina</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">Sobre mí</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#videos" class="nav-link">Videos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experiencia</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#certificates" class="nav-link">Certificados</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contacto</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
         </div>
-        <ul class="nav-menu" id="nav-menu">
-            <li class="nav-item"><a href="#home" class="nav-link">Inicio</a></li>
-            <li class="nav-item"><a href="#about" class="nav-link">Sobre mí</a></li>
-            <li class="nav-item"><a href="#gallery" class="nav-link">Galería</a></li>
-            <li class="nav-item"><a href="#videos" class="nav-link">Videos</a></li>
-            <li class="nav-item"><a href="#experience" class="nav-link">Experiencia</a></li>
-            <li class="nav-item"><a href="#certificates" class="nav-link">Certificados</a></li>
-            <li class="nav-item"><a href="#contact" class="nav-link">Contacto</a></li>
-        </ul>
     </nav>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <img class="hero-bg" src="images/foto-principal.jpg?v=3" alt="Dayana Hernández con vestido blanco">
-        <div class="hero-veil" aria-hidden="true"></div>
-        <div class="hero-copy">
-            <p class="hero-name">Dayana Hernández</p>
-            <h1 class="hero-title">
-                <span class="hero-kicker">no solo es un arte:</span>
-                <span class="hero-line">la <em>danza</em>, para mí,</span>
-                <span class="hero-line">es una forma de <em>vida</em>.</span>
-            </h1>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Dayana </span>
+                        <span class="title-line">Hernandez</span>
+                    </h1>
+                    <p class="hero-subtitle">Bailarina profesional especializada en ballet clásico y danza contemporánea</p>
+                    <div class="hero-buttons">
+                        <a href="#gallery" class="btn btn-primary">Ver Trabajo</a>
+                        <a href="#contact" class="btn btn-secondary">Contactar</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-photo">
+                        <img src="images/foto-principal.jpg?v=2" alt="Dayana Hernández con vestido blanco" class="hero-img">
+                    </div>
+                </div>
+            </div>
         </div>
         <div class="scroll-indicator">
             <div class="scroll-arrow"></div>

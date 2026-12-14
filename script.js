@@ -5,34 +5,17 @@ document.addEventListener('DOMContentLoaded', function() {
     const navMenu = document.getElementById('nav-menu');
     const navLinks = document.querySelectorAll('.nav-link');
 
-    function setMenuOpen(open) {
-        hamburger.classList.toggle('active', open);
-        navMenu.classList.toggle('active', open);
-        hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
-        hamburger.textContent = open ? 'Cerrar' : 'Menú';
-    }
-
     hamburger.addEventListener('click', function() {
-        setMenuOpen(!navMenu.classList.contains('active'));
-    });
-
-    navMenu.addEventListener('click', function(event) {
-        if (event.target === navMenu) {
-            setMenuOpen(false);
-        }
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('active');
     });
 
     // Close mobile menu when clicking on a link
     navLinks.forEach(link => {
         link.addEventListener('click', function() {
-            setMenuOpen(false);
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
         });
-    });
-
-    document.addEventListener('keydown', function(event) {
-        if (event.key === 'Escape' && navMenu.classList.contains('active')) {
-            setMenuOpen(false);
-        }
     });
 
     // Navbar scroll effect
@@ -207,12 +190,14 @@ document.addEventListener('DOMContentLoaded', function() {
         observer.observe(el);
     });
 
-    // A slight shift of the portrait, without moving the phrase
+    // Parallax effect for hero section
     window.addEventListener('scroll', function() {
-        const heroBg = document.querySelector('.hero-bg');
-        if (!heroBg) return;
-        const shift = Math.min(window.pageYOffset * 0.12, 80);
-        heroBg.style.transform = 'translateY(' + shift + 'px) scale(1.04)';
+        const scrolled = window.pageYOffset;
+        const hero = document.querySelector('.hero');
+        if (hero) {
+            const rate = scrolled * -0.5;
+            hero.style.transform = `translateY(${rate}px)`;
+        }
     });
 
     // Counter animation for stats
