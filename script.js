@@ -104,10 +104,56 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.frame').forEach(function (frame) {
         frame.addEventListener('click', function () {
             const group = frame.closest('[data-work]');
-            frames = group ? Array.from(group.querySelectorAll('.frame')) : [frame];
+            frames = group ? Array.from(group.querySelectorAll('.frame')).filter(function (item) {
+                return item.getClientRects().length > 0;
+            }) : [frame];
             openFrame(frames.indexOf(frame));
         });
+        frame.addEventListener('keydown', function (event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                frame.click();
+            }
+        });
     });
+
+    const galleryGrid = document.querySelector('.gallery-grid');
+    const galleryMore = document.getElementById('galleryMore');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    let galleryFilter = 'all';
+    let galleryExpanded = false;
+
+    function syncGallery() {
+        if (!galleryGrid) return;
+        const collapsed = galleryFilter === 'all' && !galleryExpanded;
+        galleryGrid.classList.toggle('is-collapsed', collapsed);
+        galleryGrid.classList.toggle('is-filtered', galleryFilter !== 'all');
+        galleryGrid.querySelectorAll('.gallery-item').forEach(function (item) {
+            const match = galleryFilter === 'all' || item.getAttribute('data-category') === galleryFilter;
+            item.classList.toggle('is-hidden', !match);
+        });
+        if (galleryMore) {
+            galleryMore.hidden = galleryFilter !== 'all';
+            galleryMore.setAttribute('aria-expanded', galleryExpanded ? 'true' : 'false');
+            galleryMore.textContent = galleryExpanded ? 'Ver las 6 destacadas' : 'Ver las 12 piezas';
+        }
+    }
+
+    filterButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            filterButtons.forEach(function (item) { item.classList.remove('active'); });
+            button.classList.add('active');
+            galleryFilter = button.getAttribute('data-filter') || 'all';
+            syncGallery();
+        });
+    });
+
+    if (galleryMore) {
+        galleryMore.addEventListener('click', function () {
+            galleryExpanded = !galleryExpanded;
+            syncGallery();
+        });
+    }
 
     document.getElementById('galleryLightboxClose').addEventListener('click', closeFrame);
     document.getElementById('galleryLightboxPrev').addEventListener('click', function () { openFrame(frameIndex - 1); });

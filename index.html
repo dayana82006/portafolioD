@@ -21,6 +21,7 @@
         <nav class="nav-links" id="navLinks" aria-label="Secciones">
             <a href="#identidad">Identidad</a>
             <a href="#obras">Obra</a>
+            <a href="#galeria">Galería</a>
             <a href="#investigacion">Investigación</a>
             <a href="#trayectoria">Trayectoria</a>
             <a href="#formacion">Formación</a>
@@ -141,9 +142,73 @@
             </ol>
         </section>
 
-        <section class="research" id="investigacion">
+        <section class="gallery" id="galeria">
             <div class="section-label">
                 <span>03</span>
+                <h2>Galería</h2>
+            </div>
+            <p class="gallery-intro">Doce fotografías: seis de escena y seis de la compañía. Las seis primeras abren la galería; al tocar una foto aparecen el contexto y el título con el que fue registrada.</p>
+            <div class="gallery-filters" role="group" aria-label="Filtrar galería">
+                <button type="button" class="filter-btn active" data-filter="all">Todas</button>
+                <button type="button" class="filter-btn" data-filter="escena">Escena</button>
+                <button type="button" class="filter-btn" data-filter="compania">Compañía</button>
+            </div>
+            <div class="gallery-grid is-collapsed" data-work="galeria">
+                <figure class="frame gallery-item feature" data-category="escena" tabindex="0">
+                    <img src="images/presentacion9.jpeg" alt="Bailarina de pie con vestido claro, iluminada en ámbar, sobre intérpretes recostados" style="object-position: center 42%" loading="lazy">
+                    <figcaption><strong>Figura central</strong><span class="gallery-story">Figura de pie en luz ámbar, sobre intérpretes recostados. El contraste queda entre quien permanece en pie y los cuerpos en el suelo.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tile" data-category="escena" tabindex="0">
+                    <img src="images/presentacion12.jpeg" alt="Grupo de bailarines entrelazados con telas blancas sobre un escenario oscuro" style="object-position: center 72%" loading="lazy">
+                    <figcaption><strong>Composición</strong><span class="gallery-story">Grupo entrelazado con telas blancas, aislado en un escenario casi negro.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tile" data-category="escena" tabindex="0">
+                    <img src="images/presentacion11.jpeg" alt="Cuerpos cubiertos por una tela blanca bajo luz azul" style="object-position: center 62%" loading="lazy">
+                    <figcaption><strong>Bajo la tela</strong><span class="gallery-story">Cuerpos cubiertos por una tela blanca, en luz azul. La escena reduce al grupo a una sola forma.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item feature" data-category="escena" tabindex="0">
+                    <img src="images/presentacion8.jpeg" alt="Intérprete con máscara de animal en un escenario magenta" style="object-position: 22% center" loading="lazy">
+                    <figcaption><strong>La máscara</strong><span class="gallery-story">Una intérprete con máscara de animal, en magenta, frente al grupo.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tile" data-category="escena" tabindex="0">
+                    <img src="images/presentacion10.jpeg" alt="Intérprete con una tela translúcida bajo luz ámbar" style="object-position: 38% 30%" loading="lazy">
+                    <figcaption><strong>El velo</strong><span class="gallery-story">Primer plano con una tela translúcida en luz ámbar, y otro intérprete al fondo.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tile" data-category="compania" tabindex="0">
+                    <img src="images/presentacion7.jpeg" alt="Tres intérpretes en luz azul, vistos desde la platea" style="object-position: center 34%" loading="lazy">
+                    <figcaption><strong>En azul</strong><span class="gallery-story">Tres intérpretes en luz azul, vistos desde la platea.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tall gallery-extra" data-category="compania" tabindex="0">
+                    <img src="images/presentacion2.jpeg" alt="Tres intérpretes alrededor de un canasto, con luz verde y ámbar" loading="lazy">
+                    <figcaption><strong>La cesta</strong><span class="gallery-story">Tres intérpretes alrededor de un canasto, con luz verde y ámbar. Siete Setenta &amp; Siete Dance Company.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tall gallery-extra" data-category="compania" tabindex="0">
+                    <img src="images/presentacion6.jpeg" alt="Dúo frente al muro de Siete Setenta y Siete" style="object-position: center 40%" loading="lazy">
+                    <figcaption><strong>Dúo</strong><span class="gallery-story">Dúo en luz cálida, frente al muro de la compañía. Siete Setenta &amp; Siete Dance Company.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tall gallery-extra" data-category="compania" tabindex="0">
+                    <img src="images/presentacion3.jpeg" alt="El mismo trío, con ramaje dentro del canasto" loading="lazy">
+                    <figcaption><strong>El ramaje</strong><span class="gallery-story">El mismo trío, ahora con el ramaje dentro del canasto. Siete Setenta &amp; Siete Dance Company.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tile gallery-extra" data-category="compania" tabindex="0">
+                    <img src="images/presentacion1.jpeg" alt="Retrato de grupo con canastos de Siete Setenta y Siete" loading="lazy">
+                    <figcaption><strong>Siete Setenta</strong><span class="gallery-story">Retrato de grupo con canastos, en el espacio de la compañía.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tile gallery-extra" data-category="compania" tabindex="0">
+                    <img src="images/presentacion4.jpeg" alt="Otra toma de conjunto de Siete Setenta y Siete" loading="lazy">
+                    <figcaption><strong>La compañía</strong><span class="gallery-story">Otra toma de conjunto, con el elenco en el suelo y de pie.</span></figcaption>
+                </figure>
+                <figure class="frame gallery-item tile gallery-extra" data-category="escena" tabindex="0">
+                    <img src="images/presentacion13.jpeg" alt="Elenco de seis intérpretes al final de la función" style="object-position: center 42%" loading="lazy">
+                    <figcaption><strong>Elenco</strong><span class="gallery-story">Saludo final. El elenco en línea, al cierre de la función.</span></figcaption>
+                </figure>
+            </div>
+            <button type="button" class="gallery-more" id="galleryMore" aria-expanded="false">Ver las 12 piezas</button>
+        </section>
+
+        <section class="research" id="investigacion">
+            <div class="section-label">
+                <span>04</span>
                 <h2>Investigación</h2>
             </div>
             <blockquote>
@@ -167,7 +232,7 @@
 
         <section class="path" id="trayectoria">
             <div class="section-label">
-                <span>04</span>
+                <span>05</span>
                 <h2>Trayectoria</h2>
             </div>
             <ol class="path-list">
@@ -196,7 +261,7 @@
 
         <section class="study" id="formacion">
             <div class="section-label">
-                <span>05</span>
+                <span>06</span>
                 <h2>Formación</h2>
             </div>
             <ul class="study-list">
